@@ -951,6 +951,23 @@ details p { margin: 0 0 20px; max-width: var(--measure); color: var(--steel); }
 .navlinks a { color: var(--steel); text-decoration: none; font-weight: 600; font-size: .98rem; white-space: nowrap; padding: 4px 0; }
 .navlinks a:hover { color: var(--ice); }
 .navlinks a[href="#download"] { color: var(--cyan); }
+.navdonate {
+  display: inline-flex; align-items: center; gap: 7px; flex: none;
+  padding: 6px 14px 6px 11px; border: 1.5px solid #ff5a76; border-radius: 999px;
+  color: #ffd9e0; text-decoration: none; font-weight: 700; font-size: .95rem; white-space: nowrap;
+  background: rgba(255, 90, 118, .10);
+  transition: background .2s, color .2s, transform .2s;
+}
+.navdonate .heart { width: 17px; height: 17px; fill: #ff5a76; transform-origin: 50% 60%; animation: heartbeat 6s ease-in-out infinite; }
+.navdonate:hover, .navdonate:focus-visible { background: #ff5a76; color: var(--night); transform: translateY(-1px); }
+.navdonate:hover .heart, .navdonate:focus-visible .heart { fill: var(--night); animation: heartbeat 1.1s ease-in-out infinite; }
+@keyframes heartbeat {
+  0%, 82%, 100% { transform: scale(1); }
+  86% { transform: scale(1.22); }
+  90% { transform: scale(.95); }
+  94% { transform: scale(1.14); }
+}
+@media (prefers-reduced-motion: reduce) { .navdonate .heart, .navdonate:hover .heart { animation: none; } }
 html { scroll-padding-top: 70px; }
 
 .hero { min-height: auto; padding-top: 58px; }
@@ -1044,6 +1061,8 @@ html { scroll-padding-top: 70px; }
   .sitenav-in { gap: 16px; }
   .navlinks { gap: 16px; }
   .navlinks a[href="why/"], .navlinks a[href="#status"], .navlinks a[href="#server"] { display: none; }
+  .navdonate { padding: 6px 10px; }
+  .navdonate span { display: none; }
   .pillars { grid-template-columns: 1fr; gap: 20px; }
   .dl-server { padding: 22px 20px; }
   .dl-client { padding: 20px; }

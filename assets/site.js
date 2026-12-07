@@ -5,6 +5,7 @@
     navServer: "Server-App",
     navStatus: "Stand",
     navWhy: "Warum dieses Projekt",
+    navDonate: "Unterstützen",
     heroAlt: "Das Spiel auf einem Fernseher, davor die Server-App mit ihren Einstellungen auf einem Handy",
     sp1: "Dein eigener Server",
     sp1t: "Das Spiel spricht mit einem Server, den du betreibst, nicht mit dem offiziellen. Kein PS Plus, kein Konto bei irgendwem.",

@@ -14,8 +14,8 @@
 <meta name="theme-color" content="#070b12">
 <link rel="icon" href="../assets/favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="../assets/fonts.css">
-<link rel="stylesheet" href="../assets/style.css?v=35">
-<link rel="stylesheet" href="../assets/why.css?v=6">
+<link rel="stylesheet" href="../assets/style.css?v=44">
+<link rel="stylesheet" href="../assets/why.css?v=7">
 </head>
 <body>
 
@@ -23,9 +23,15 @@
   <div class="why-hero-bg" aria-hidden="true"></div>
   <div class="topbar why-top">
     <a class="mark" href="../" data-t="home">The Crew Reborn</a>
-    <button class="lang" id="lang" type="button" aria-label="Sprache wechseln / switch language">
-      <span data-lang="en">EN</span><span data-lang="de">DE</span>
-    </button>
+    <div class="why-topright">
+      <a class="navdonate" href="https://ko-fi.com/knutwurst" target="_blank" rel="noopener" data-click="donate-why" aria-label="Support the project on Ko-fi">
+        <svg class="heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.8-9.3C.7 8.6 2.6 4.5 6.4 4.1c2.2-.2 4 1 5.6 3 1.6-2 3.4-3.2 5.6-3 3.8.4 5.7 4.5 4.2 7.6C19.5 16.4 12 21 12 21z"/></svg>
+        <span data-t="navDonate">Support</span>
+      </a>
+      <button class="lang" id="lang" type="button" aria-label="Sprache wechseln / switch language">
+        <span data-lang="en">EN</span><span data-lang="de">DE</span>
+      </button>
+    </div>
   </div>
   <div class="why-copy">
     <p class="why-kicker" data-t="kicker">Servers offline since 31 March 2024</p>
@@ -173,6 +179,7 @@
 (function () {
   const DE = {
     home: "The Crew Reborn",
+    navDonate: "Unterstützen",
     kicker: "Server offline seit 31. März 2024",
     h1a: "Gekauft.",
     h1b: "Abgeschaltet.",

@@ -32,6 +32,7 @@
 .why-top { position: relative; z-index: 2; }
 .why-top .mark { text-decoration: none; color: var(--ice); }
 .why-top .mark:hover { color: var(--cyan); }
+.why-topright { display: flex; align-items: center; gap: 12px; }
 
 .why-copy {
   width: min(1160px, 100% - 32px);
