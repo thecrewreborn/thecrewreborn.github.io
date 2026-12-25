@@ -50,7 +50,7 @@
         <a class="btn btn-primary" href="#download" data-i18n="ctaDownload">Download</a>
         <a class="btn btn-ghost" href="#video" data-i18n="ctaVideo">Watch it run</a>
       </div>
-      <a class="news" href="#whatsnew"><b data-i18n="newsTag">New</b> <span data-i18n="news">Pre-release 0.2.0: the server now runs on an Android phone</span></a>
+      <a class="news" href="#whatsnew"><b data-i18n="newsTag">New</b> <span data-i18n="news">Pre-release 0.2.2: login fix, and change servers without restarting the game</span></a>
     </div>
     <figure class="hero-art"><img src="assets/shots/hero-art.webp?v=2" width="1400" height="1000" alt="The game on a TV, the server app with its settings on a phone in front of it" data-i18n-alt="heroAlt"></figure>
   </div>
@@ -73,7 +73,7 @@
   <section id="download" class="band download">
     <div class="wrap">
       <h2 data-i18n="dlTitle">Download</h2>
-      <p class="dl-meta" id="dlMeta">Version 0.2.0 · Pre-release</p>
+      <p class="dl-meta" id="dlMeta">Version 0.2.2 · Pre-release</p>
       <div class="dl-box">
         <div class="dl-server">
           <h3 data-i18n="dlServer">Server</h3>
@@ -93,12 +93,12 @@
           <div class="dl-client">
             <h3><span data-i18n="dlPs4">Console patch</span> <small>PS4 · PS5</small></h3>
             <p class="dl-what" data-i18n="dlPs4Text">For GoldHEN, CUSA00161 with update 1.21 or the base game 1.00.</p>
-            <a class="btn btn-ghost dl-btn" data-asset="PS4" data-click="download-ps4" href="https://github.com/thecrewreborn/server/releases/download/v0.2.0/TheCrewReborn-PS4-0.2.0.zip"><span data-i18n="dlGet2">Download</span><small class="dl-size"></small></a>
+            <a class="btn btn-ghost dl-btn" data-asset="PS4" data-click="download-ps4" href="https://github.com/thecrewreborn/server/releases/download/v0.2.2/TheCrewReborn-PS4-0.2.2.zip"><span data-i18n="dlGet2">Download</span><small class="dl-size"></small></a>
           </div>
           <div class="dl-client">
             <h3><span data-i18n="dlPc">PC patch</span> <small>PC</small></h3>
             <p class="dl-what" data-i18n="dlPcText">For TheCrew.exe 1.2.0.0, the Ubisoft Connect and the Steam version.</p>
-            <a class="btn btn-ghost dl-btn" data-asset="PC" data-click="download-pc" href="https://github.com/thecrewreborn/server/releases/download/v0.2.0/TheCrewReborn-PC-0.2.0.zip"><span data-i18n="dlGet3">Download</span><small class="dl-size"></small></a>
+            <a class="btn btn-ghost dl-btn" data-asset="PC" data-click="download-pc" href="https://github.com/thecrewreborn/server/releases/download/v0.2.2/TheCrewReborn-PC-0.2.2.zip"><span data-i18n="dlGet3">Download</span><small class="dl-size"></small></a>
           </div>
         </div>
       </div>
@@ -126,19 +126,15 @@
         <p class="dl-other"><strong data-i18n="dlOtherTitle">Playing on a server outside your home?</strong> <span data-i18n="dlOther">The game finds a server in your home network by itself. For any other server, ask its owner for the address and enter it exactly as given: on the PS4 in the file /data/TheCrew/server.txt (copy it to the console over FTP), on the PC after Host= in reborn.ini. The README in the server download explains every step.</span></p>
       </details>
       <div class="dl-new" id="whatsnew">
-        <h3 data-i18n="newTitle">What's new in 0.2.0</h3>
+        <h3 data-i18n="newTitle">What's new in 0.2.1 and 0.2.2</h3>
         <ul class="changes">
-          <li data-i18n="ch1">The server runs on Android phones: an app with the admin page built in.</li>
-          <li data-i18n="ch2">Admin page: a player view with cars, missions, skills and medals; the page fits a phone.</li>
-          <li data-i18n="ch3">A skill medal gives a performance part for your car, shown on the result screen.</li>
-          <li data-i18n="ch4">Logins survive a server restart, and the game may start before the server.</li>
-          <li data-i18n="ch5">PC: crew invites to PS4 players work again, also with a VPN on the PC.</li>
-          <li data-i18n="ch6">Players stay visible to each other after a server restart.</li>
-          <li data-i18n="ch7">Optional text chat on PC, off by default.</li>
-          <li data-i18n="ch8">Leaderboards keep every player's best score.</li>
-          <li data-i18n="ch9">Skill ghosts and the PC game's settings are kept on the server.</li>
-          <li data-i18n="ch10">Optional bonus cars and items from the account reward packs.</li>
-          <li data-i18n="ch11">The guide names the Windows firewall rule a PC needs to host a crew session.</li>
+          <li data-i18n="ch1">The login no longer stops while it loads your save, and the error #4_589f57fb_1 is fixed.</li>
+          <li data-i18n="ch2">You can change to another server in your home network without restarting the game. After the change, log in again; on the PC it can take several tries.</li>
+          <li data-i18n="ch3">Two PCs drive in one crew, tested with the server on Windows.</li>
+          <li data-i18n="ch4">Players who were in a menu or a mission for a while show up again for the others.</li>
+          <li data-i18n="ch5">Windows: a click into the server window no longer pauses the server.</li>
+          <li data-i18n="ch6">PC: the patch now loads completely on Windows versions where a part was missing.</li>
+          <li data-i18n="ch7">Optional status report: the server sends it once a day if you agree, without player names, saves or login data.</li>
         </ul>
       </div>
       <p class="dl-foot"><a href="#versions" data-i18n="dlReq">Supported versions</a><a href="https://github.com/thecrewreborn/server/releases" id="dlNotes" data-i18n="dlNotes">Release notes and all files</a><a href="https://github.com/thecrewreborn/server/issues" data-i18n="dlBug">Report a bug</a><span data-i18n="dlFree">Free of charge. The server is open source (GPL 3).</span></p>
@@ -281,7 +277,7 @@
           <li class="done" id="names"><h3><span data-i18n="mnames">Protected player names</span></h3><p data-i18n="mnamest">Every PS4 and every PC creates its own key, and a player name belongs only to its player's devices. Nobody from outside the home network can take over someone else's name or save, so the server can run on the internet too. At home your PS4 and PC still join your name by themselves.</p></li>
           <li class="done" id="android"><h3><span data-i18n="mandroid">Server on an Android phone</span></h3><p data-i18n="mandroidt">Since 0.2.0 the server also runs as an app on an Android phone, with the admin page built in. A PS4 logged in to a server on a phone, also after a game restart with the phone's screen off.</p></li>
           <li class="here" id="prerelease"><h3><span data-i18n="mpre">Pre-release: download and try it</span></h3><p data-i18n="mpret">The server is open source and runs on Windows, macOS, Linux and Android; the console patch and the PC file come with it. Every activity and the whole story are built, but not all of it is tested yet. Expect bugs, and please report them.</p>
-            <p class="leg-links"><a class="btn btn-primary btn-small" href="#download" data-i18n="download">Download 0.2.0</a> <a class="btn btn-ghost btn-small" href="https://github.com/thecrewreborn/server/issues" data-i18n="reportBug">Report a bug</a></p></li>
+            <p class="leg-links"><a class="btn btn-primary btn-small" href="#download" data-i18n="download">Download 0.2.2</a> <a class="btn btn-ghost btn-small" href="https://github.com/thecrewreborn/server/issues" data-i18n="reportBug">Report a bug</a></p></li>
           <li><h3 data-i18n="m5">Every activity, tested</h3><p data-i18n="m5t">Summit events, police chases, factions and the parts shops calculate like the original server. Each one gets tested on PS4 and PC.</p></li>
           <li><h3 data-i18n="m6">Release 1.0</h3><p data-i18n="m6t">The whole story played from start to finish, every activity tested, and a step-by-step guide.</p></li>
         </ol>
@@ -440,7 +436,7 @@
       </details>
       <details>
         <summary data-i18n="q4">When can I download it?</summary>
-        <p data-i18n="a4">Now: pre-release 0.2.0 is in the download section at the top of this page, with the server for Windows, macOS, Linux and Android phones, the PS4 patch and the PC patch. Not everything is tested yet; release 1.0 follows once the whole story is played through.</p>
+        <p data-i18n="a4">Now: pre-release 0.2.2 is in the download section at the top of this page, with the server for Windows, macOS, Linux and Android phones, the PS4 patch and the PC patch. Not everything is tested yet; release 1.0 follows once the whole story is played through.</p>
       </details>
       <details>
         <summary data-i18n="q6">Can I support the project?</summary>
@@ -487,6 +483,6 @@
 
 <script src="assets/stats.js?v=1" defer></script>
 <script src="assets/content.js?v=29"></script>
-<script src="assets/site.js?v=67"></script>
+<script src="assets/site.js?v=68"></script>
 </body>
 </html>
