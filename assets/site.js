@@ -28,6 +28,7 @@
     dlA3: "Das Handy muss im selben WLAN sein wie deine Konsole oder dein PC.",
     dlPs4b: "Auf PS4 oder PS5",
     dlPcb: "Am PC",
+    ch8: "Der Server gibt den Subaru BRZ und die Circuit-Ausführung des Mazda MX-5 bei den Händlern wieder frei. Im Spiel noch nicht getestet.",
     ch1: "Der Login bleibt beim Laden des Spielstands nicht mehr hängen, und der Fehler #4_589f57fb_1 ist behoben.",
     ch2: "Du kannst im Heimnetz auf einen anderen Server wechseln, ohne das Spiel neu zu starten. Melde dich nach dem Wechsel noch einmal an; am PC kann das mehrere Versuche brauchen.",
     ch3: "Zwei PCs fahren in einer Crew, getestet mit dem Server unter Windows.",
@@ -82,7 +83,7 @@
     ctaStatus: "Zum aktuellen Stand",
     ctaWhy: "Warum dieses Projekt",
     newsTag: "Neu",
-    news: "Pre-Release 0.2.2: Login-Fehler behoben, Serverwechsel ohne Neustart des Spiels",
+    news: "Pre-Release 0.2.3: Der Server gibt den Subaru BRZ beim Händler wieder frei",
     bugLink: "Fehler gefunden? Melde ihn auf GitHub",
     fan: "Fanprojekt. Kein offizielles Produkt von Ubisoft.",
     videoTitle: "Das Spiel in Aktion",
@@ -90,7 +91,7 @@
     videoAll: "Die ganze Serie auf YouTube",
     videoNote: "Das Video wird erst nach dem Klick von YouTube geladen.",
     dlNew: "Was ist neu",
-    newTitle: "Neu in 0.2.1 und 0.2.2",
+    newTitle: "Neu in 0.2.1 bis 0.2.3",
     newText: "Der Server läuft jetzt auch auf einem Android-Handy. Starte die App und spiel wie gewohnt auf deiner PS4 oder deinem PC, mit der Verwaltungsseite des Servers in der Hand. Dazu eine Spieleransicht auf dieser Seite und Korrekturen für Anmeldungen und Crossplay.",
     newPicAlt: "Das Spiel auf einem Fernseher, daneben die Server-App mit ihrer Verwaltungsseite auf einem Handy",
     newFoot: "Außerdem neu: Die Anleitung des Servers nennt die Regel für die Windows-Firewall, die ein PC braucht, damit PS4-Spieler seiner Crew-Sitzung beitreten können.",
@@ -158,7 +159,7 @@
     mpre: "Pre-Release: herunterladen und ausprobieren",
     now: "Jetzt verfügbar",
     mpret: "Der Server ist Open Source und läuft unter Windows, macOS, Linux und Android; Konsolen-Patch und PC-Datei sind dabei. Alle Aktivitäten und die komplette Story sind gebaut, aber noch nicht alles ist getestet. Es kann daher noch zu Fehlern kommen. Bitte melde sie auf GitHub.",
-    download: "0.2.2 herunterladen",
+    download: "0.2.3 herunterladen",
     reportBug: "Fehler melden",
     reportBug2: "Fehler melden",
     footDownload: "Download",
@@ -321,7 +322,7 @@
     q7: "Gibt es eine PC-Version?",
     a7: "Ja. Die PC-Version läuft auf demselben Server wie die PS4-Fassung: Eine kleine Datei im Spielordner leitet sie dorthin um. Anmeldung, Prolog und offene Welt funktionieren schon; die Datei ist im PC-Download des Pre-Releases enthalten. Du brauchst dein eigenes Exemplar des PC-Spiels: Die Ubisoft-Connect- und die Steam-Version funktionieren beide.",
     q4: "Wann kann ich es herunterladen?",
-    a4: "Jetzt: Das Pre-Release 0.2.2 steht oben auf dieser Seite im Download-Bereich bereit, mit dem Server für Windows, macOS, Linux und Android-Handys, dem PS4-Patch und dem PC-Patch. Noch ist nicht alles getestet; Release 1.0 folgt, sobald die komplette Story durchgespielt ist.",
+    a4: "Jetzt: Das Pre-Release 0.2.3 steht oben auf dieser Seite im Download-Bereich bereit, mit dem Server für Windows, macOS, Linux und Android-Handys, dem PS4-Patch und dem PC-Patch. Noch ist nicht alles getestet; Release 1.0 folgt, sobald die komplette Story durchgespielt ist.",
     q6: "Kann ich das Projekt unterstützen?",
     a6: "Ja, mit einem freiwilligen Beitrag auf Ko-fi. Das Projekt bleibt in jedem Fall kostenlos, und eine Unterstützung schaltet keine zusätzlichen Inhalte frei.",
     kofi: "Auf Ko-fi unterstützen",
@@ -472,7 +473,7 @@
   function renderDownloads() {
     const meta = document.getElementById("dlMeta");
     if (!meta) return;
-    const r = release || { tag_name: "v0.2.2", prerelease: true, published_at: null, assets: [] };
+    const r = release || { tag_name: "v0.2.3", prerelease: true, published_at: null, assets: [] };
     const parts = ["Version " + r.tag_name.replace(/^v/, ""), r.prerelease ? (lang === "de" ? "Pre-Release" : "Pre-release") : "Release"];
     if (r.published_at) {
       parts.push(new Date(r.published_at).toLocaleDateString(lang === "de" ? "de-DE" : "en-GB",
